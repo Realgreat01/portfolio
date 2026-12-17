@@ -6,14 +6,12 @@ export default defineNuxtConfig({
 
   modules: [
     "@nuxt/image",
-    "v-gsap-nuxt",
     "nuxt-security",
     "nuxt-skills",
     "nuxt-gtag",
     "@nuxtjs/seo",
     "@nuxtjs/google-fonts",
     "@pinia/nuxt",
-    "@vueuse/motion/nuxt",
   ],
 
   site: {
@@ -92,8 +90,9 @@ export default defineNuxtConfig({
 
   googleFonts: {
     families: {
-      Inter: [400, 500, 600, 700],
-      "JetBrains+Mono": [400, 700],
+      Inter: [400, 500],
+      "Space+Grotesk": [500, 600, 700],
+      "JetBrains+Mono": [400, 500, 700],
     },
     display: "swap",
     prefetch: true,
