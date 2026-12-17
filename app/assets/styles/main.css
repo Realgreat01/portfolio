@@ -1,97 +1,48 @@
-@import "./tailwind.css";
-
-/* ---------- drcodes.dev — Precision Instrumentation ----------
-   Swiss editorial grid · 1px hairlines · one surgical accent.
-   Light: #F7F7F5 lab paper / #111113 ink
-   Dark:  #0B0B0D obsidian / #F2F2F4 ink
-   Accent: signal vermilion #E5484D
--------------------------------------------------------------- */
-
+/* Base styles - UnoCSS handles everything else */
 :root {
-  --bg: #f7f7f5;
-  --surface: #ffffff;
---surface-highlight: rgba(17, 17, 19, 0.08);
-  --ink: #111113;
-  --ink-muted: #55555c;
-  --ink-faint: #8a8a92;
-  --accent: #e5484d;
-  --hairline: rgba(17, 17, 19, 0.14);
-  --hairline-soft: rgba(17, 17, 19, 0.07);
-  --chip: rgba(17, 17, 19, 0.05);
-  --grid-line: rgba(229, 72, 77, 0.10);
-  --shadow: rgba(17, 17, 19, 0.08);
+  --brand: #152bf1;
 }
 
-:root[data-theme="dark"] {
-  --bg: #0b0b0d;
-  --surface: #121215;
---surface-highlight: rgba(255, 255, 255, 0.08);
-  --ink: #f2f2f4;
-  --ink-muted: #a7a7ae;
-  --ink-faint: #6e6e76;
-  --accent: #e5484d;
-  --hairline: rgba(242, 242, 244, 0.16);
-  --hairline-soft: rgba(242, 242, 244, 0.08);
-  --chip: rgba(242, 242, 244, 0.06);
-  --grid-line: rgba(229, 72, 77, 0.14);
-  --shadow: rgba(0, 0, 0, 0.4);
+html {
+  scroll-behavior: smooth;
 }
-
-html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
-  font-size: 17px;
-  line-height: 1.65;
-  overflow-x: hidden;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  transition: background 0.25s ease, color 0.25s ease;
 }
 
-@media (max-width: 640px) {
-  body { font-size: 16px; }
+/* Dark mode */
+html.dark {
+  color-scheme: dark;
 }
 
-::selection { background: var(--accent); color: var(--bg); }
-
-a { color: inherit; text-decoration: none; }
-button { font-family: inherit; }
-
-/* ---------- Shared Swiss structure ---------- */
-.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding-inline: clamp(1.25rem, 5vw, 3rem); }
-.section { padding-block: clamp(3.5rem, 8vw, 6rem); border-top: 1px solid var(--hairline-soft); }
-
-.section-title {
-  display: flex; align-items: baseline; gap: 0.9rem;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: clamp(1.35rem, 3vw, 1.7rem);
-  font-weight: 600; letter-spacing: -0.01em;
-  color: var(--ink); margin: 0 0 2.4rem; white-space: nowrap;
+/* Selection */
+::selection {
+  background: var(--brand);
+  color: white;
 }
-.section-title::after { content: ""; flex: 1; height: 1px; background: var(--hairline); transform: translateY(-0.35em); }
-.section-title .no { font-family: "JetBrains Mono", monospace; font-size: 0.85rem; font-weight: 400; color: var(--accent); }
 
-.mono { font-family: "JetBrains Mono", monospace; }
-.muted { color: var(--ink-muted); }
-
-/* ---------- X-Ray Mode (Cmd+I) ---------- */
-/* Layout grid overlay */
-html[data-xray="on"] body::before {
-  content: ""; position: fixed; inset: 0; z-index: 999; pointer-events: none;
-  background:
-    repeating-linear-gradient(to right, var(--grid-line) 0 1px, transparent 1px calc(100% / 12)),
-    repeating-linear-gradient(to bottom, var(--grid-line) 0 1px, transparent 1px 96px);
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
 }
-/* Engineering notes on tagged elements */
-.xray-note { display: none; }
-html[data-xray="on"] .xray-note { display: block; }
-html[data-xray="on"] [data-xray-target] { outline: 1px dashed var(--accent); outline-offset: 4px; }
 
-/* ---------- Reduced motion ---------- */
+/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

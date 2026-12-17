@@ -1,4 +1,4 @@
-import tailwindcss from "@tailwindcss/vite";
+import { defineConfig } from 'unocss'
 import appConfig from "./app-config";
 
 export default defineNuxtConfig({
@@ -12,6 +12,9 @@ export default defineNuxtConfig({
     "@nuxtjs/seo",
     "@nuxtjs/google-fonts",
     "@pinia/nuxt",
+    "@unocss/nuxt",
+    "@nuxt/icon",
+    "@kalimahapps/vue-icons/nuxt",
   ],
 
   site: {
@@ -124,9 +127,9 @@ export default defineNuxtConfig({
 
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
-  css: ["~/assets/styles/main.css"],
+  css: ["~/assets/styles/main.css", "virtual:uno.css"],
 
   vite: {
-    plugins: [tailwindcss()],
+    plugins: [],
   },
 });

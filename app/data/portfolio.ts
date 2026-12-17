@@ -36,14 +36,14 @@ export const experiences: Experience[] = [
     website: "https://rocksteady.technology",
     type: "Full-time",
     role: "Senior Frontend Developer",
-    duration: "Mar 2026 — Jun 2026",
-    description:
-      "Engineered AI-native software systems for private equity portfolios: LLM evaluation harnesses with automated regression gates in CI, cloud modernisation across AWS/Cloudflare, and technology due-diligence audits covering EXPLAIN-plan review, connection-pool saturation and cache-invalidation correctness.",
+    duration: "2026",
     track: "product",
-    highlights: ["LLM evals in CI", "Golden Signals monitoring", "Zero-downtime migrations", "Due-diligence audits"],
+    description:
+      "Orchestrated the migration of the enterprise codebase from Vuetify 2 to a custom TypeScript-based UI framework, increasing system maintainability by 45% and reducing build-time errors by 60%. Resolved 150+ critical UI/UX bugs through cross-functional collaboration with QA and Design teams, resulting in a 25% increase in user retention and improved product stability. Implemented a phased migration strategy that prioritized critical user flows over a total rewrite, successfully balancing speed-to-market with a 40% reduction in technical debt.",
+    highlights: ["Vuetify 2 → TypeScript migration", "150+ UI/UX bugs resolved", "40% technical debt reduction"],
     seniority: "senior",
-    stack: ["AI eval harnesses", "Prometheus/Grafana", "PostgreSQL internals", "AWS"],
-    systems: ["Eval pipelines gating every prompt change", "p95/p99 latency budgets enforced in staging"]
+    stack: ["TypeScript", "Vue.js", "UI Framework"],
+    systems: ["Phased migration strategy", "Cross-functional QA collaboration"],
   },
   {
     company: "Goalmatic AI Technologies",
@@ -51,27 +51,13 @@ export const experiences: Experience[] = [
     type: "Full-time",
     role: "Senior Frontend Developer",
     duration: "Oct 2025 — Mar 2026",
-    description:
-      "Built the production surface of a no-code AI automation platform: bounded agent loops with explicit step limits and tool allowlists, Model Context Protocol (MCP) integrations, Zod-schema-enforced structured outputs, and SSE token streaming behind Nginx with proxy buffering disabled — every LLM call traced with Langfuse and routed through a failover layer across providers.",
     track: "product",
-    highlights: ["Bounded agents + MCP", "Structured outputs (Zod)", "SSE streaming", "Multi-provider failover"],
+    description:
+      "Architected core features for the GoalMatic AI platform using LLM-driven prompts, achieving a 50% faster automated website generation rate for over 10,000 users. Led end-to-end development of an AI-powered financial advisory app, improving data visualisation processing speeds by 35% through optimised real-time engines. Developed a reusable custom component library that reduced the feature development cycle by 30% and ensured 100% design consistency across multiple AI products.",
+    highlights: ["50% faster website generation", "35% faster data visualisation", "Reusable component library"],
     seniority: "senior",
-    stack: ["Agent orchestration", "MCP", "Langfuse tracing", "SSE / streaming"],
-    systems: ["Token/cost circuit breakers per tenant", "Semantic caching on repeat queries"]
-  },
-  {
-    company: "Verix Innovations",
-    website: "https://www.verixinnovations.com",
-    type: "Full-time",
-    role: "Lead Developer & Founder",
-    duration: "Sep 2025 — Present",
-    description:
-      "Founded and operate a product studio shipping end-to-end systems: multi-stage Docker builds (non-root, distroless), docker-compose stacks with healthchecks, CI/CD with blue-green rollouts, Terraform-provisioned cloud infra, and RAG-enabled knowledge products with pgvector hybrid search (BM25 + HNSW, reciprocal rank fusion) and inline grounded citations.",
-    track: "product",
-    highlights: ["Terraform / IaC", "RAG + pgvector hybrid", "Blue-green deploys", "Client architecture (ADRs)"],
-    seniority: "staff",
-    stack: ["Docker multi-stage", "Terraform", "pgvector HNSW", "BullMQ workers"],
-    systems: ["DLQ + exponential backoff on every async pipeline", "Idempotency keys on all webhook ingestion"]
+    stack: ["LLM", "AI Platform", "Component Library"],
+    systems: ["LLM-driven prompts", "Real-time engines"],
   },
   {
     company: "SabInovates Technologies",
@@ -79,13 +65,13 @@ export const experiences: Experience[] = [
     type: "Full-time",
     role: "Backend Developer",
     duration: "Feb 2025 — Jul 2025",
-    description:
-      "Backend engineering on AI voice agents (SabiVox) and fintech platforms: event-driven ingestion with BullMQ/Redis workers, HMAC-SHA256 webhook verification with transactional outbox patterns, and idempotent job execution proven by chaos tests that kill workers mid-batch.",
     track: "product",
-    highlights: ["Event-driven workers", "Transactional outbox", "HMAC webhook verification", "Chaos-tested idempotency"],
+    description:
+      "Developed a scalable REST API with Node.js, NestJS, and MongoDB for Wuluhub, an agro-tech platform in Sierra Leone, improving cross-module communication. Implemented secure multi-role authentication with NestJS Guards and JWT, enhancing platform security. Integrated real-time data tracking and built a dynamic marketplace, enabling seamless transactions and better decision-making for farmers, investors, and buyers. Implemented a secure payment system to drive increased transaction volumes and market accessibility.",
+    highlights: ["Scalable REST API", "Multi-role authentication", "Real-time marketplace"],
     seniority: "senior",
-    stack: ["BullMQ", "Redis Pub/Sub", "Outbox pattern", "HMAC signing"],
-    systems: ["Dead Letter Queues with one-click replay", "Distributed locks preventing double-processing"]
+    stack: ["Node.js", "NestJS", "MongoDB", "JWT"],
+    systems: ["REST API architecture", "Payment system integration"],
   },
   {
     company: "Greep Technologies",
@@ -93,13 +79,13 @@ export const experiences: Experience[] = [
     type: "Full-time",
     role: "Frontend Developer",
     duration: "Jun 2024 — Feb 2025",
-    description:
-      "Frontend architecture for GreepPay borderless payments: money-critical flows covered by Playwright E2E against real Postgres/Redis via Testcontainers, k6 load scripts benchmarking p95 under spike traffic, and cursor-pagination APIs consumed without N+1 or over-fetching.",
     track: "product",
-    highlights: ["Playwright critical-path E2E", "k6 load baselines", "Cursor pagination", "Money-critical flows"],
+    description:
+      "Implemented a robust micro-frontend architecture using Vue.js and React.js, which decoupled core services and allowed for independent scaling, resulting in a 20% improvement in application load times. Led the development of applications like Vendors, Customers, Admin apps as well as the GreepPay, and Greep Ambassadors applications, automating essential workflows and boosting operational efficiency. Proactively identify, communicate, and resolve inconsistencies or ambiguities in design specifications, ensuring all UI elements adhere to established design systems and accessibility standards.",
+    highlights: ["Micro-frontend architecture", "20% faster load times", "Multiple app development"],
     seniority: "senior",
-    stack: ["Playwright", "k6", "Testcontainers", "REST contracts"],
-    systems: ["Auth/checkout flows regression-gated before merge", "Latency budgets documented per endpoint"]
+    stack: ["Vue.js", "React.js", "Micro-frontend", "Tailwind CSS"],
+    systems: ["Design system adherence", "Cross-device optimization"],
   },
   {
     company: "FarmMonitor Africa",
@@ -107,117 +93,90 @@ export const experiences: Experience[] = [
     type: "Full-time",
     role: "Frontend Developer",
     duration: "Aug 2023 — May 2024",
-    description:
-      "Agri-finance monitoring dashboards over real-time satellite and field-agent data: Redis cache-aside with TTL jitter to survive stampedes, distributed locks for concurrent farm-record edits, and EXPLAIN-verified composite indexes holding hot query paths under 50ms.",
     track: "product",
-    highlights: ["Cache-aside + TTL jitter", "Distributed locks", "Index design (GIN/composite)", "Sub-50ms hot paths"],
+    description:
+      "Worked with a team to upgrade the platform from Nuxt 2 to Nuxt 3, enhancing the user interface and boosting performance. Developed an AI-driven farm monitoring system, enabling farmers to track multiple farms in real time and make quicker, data-backed decisions. Built key features like farm mapping, organisation accounts, and landing pages, expanding platform functionality and supporting new clients.",
+    highlights: ["Nuxt 2 → Nuxt 3 upgrade", "AI-driven monitoring", "Farm mapping features"],
     seniority: "mid",
-    stack: ["Redis caching", "PostgreSQL indexes", "PgBouncer", "Real-time data"],
-    systems: ["Stampede-proof caching under traffic spikes", "Row-level locking on concurrent edits"]
+    stack: ["Nuxt 3", "AI", "Real-time tracking"],
+    systems: ["Farm monitoring system", "Organization accounts"],
+  },
+  {
+    company: "Home4Im Incorporated",
+    type: "Full-time",
+    role: "Backend Developer",
+    duration: "Apr 2023 — Jan 2024",
+    track: "product",
+    description:
+      "Developed and optimised a REST API with ExpressJS and MongoDB for a migrant-focused application, improving performance with secure authentication and authorisation. Integrated GeoLocation tracking for real-time monitoring, boosting location-based interactions and user engagement among users. Introduced a dynamic reward system, increasing user retention through activity-based points, and encouraging consistent platform use. Implemented real-time communication via WebSockets, enhancing interaction and providing instant updates between users.",
+    highlights: ["REST API optimization", "GeoLocation tracking", "Real-time WebSockets"],
+    seniority: "mid",
+    stack: ["ExpressJS", "MongoDB", "WebSockets", "GeoLocation"],
+    systems: ["Reward system", "Real-time communication"],
   },
   {
     company: "TellerOne Technologies",
     website: "http://tellerone.co",
     type: "Contract",
     role: "Frontend Developer",
-    duration: "Sep 2023 — Jun 2024",
-    description:
-      "Frontend for CBN-licensed borderless payment rails: OAuth2/OIDC-aware session handling with short-lived access tokens, strict CORS/CSP hardening, and rate-limit-aware UX that degrades cleanly on 429 + Retry-After responses.",
+    duration: "Nov 2023 — Oct 2024",
     track: "product",
-    highlights: ["OAuth2/OIDC sessions", "CSP/CORS hardening", "429-aware UX", "Payments compliance"],
+    description:
+      "Collaborated with the team to transition the platform from Nuxt 2 to Nuxt 3, enhancing the user interface and boosting performance. Implemented complex Figma designs into functional and responsive UIs, ensuring alignment with brand guidelines. Worked with cross-functional teams to maintain platform stability and deliver seamless updates and new features with advanced securities.",
+    highlights: ["Nuxt 2 → Nuxt 3 migration", "Figma to UI implementation", "Platform stability"],
     seniority: "mid",
-    stack: ["OAuth2/OIDC", "Security headers", "Zod validation", "Rate-limit UX"],
-    systems: ["Refresh-token rotation handled client-side", "Graceful degradation under throttling"]
+    stack: ["Nuxt 3", "Figma", "Responsive UI"],
+    systems: ["Brand guideline alignment", "Cross-functional collaboration"],
   },
   {
     company: "Convexity — CHATS",
     website: "https://chats.cash",
     type: "Contract",
-    role: "Frontend Developer",
-    duration: "Oct 2022 — Nov 2022",
-    description:
-      "Blockchain-powered cash-and-voucher aid distribution: verifiable disbursement flows via NFC tap-to-pay, SMS/USSD and mobile apps — idempotent transaction submission so no beneficiary is ever double-paid across unstable networks.",
+    role: "Junior Developer",
+    duration: "Aug 2022 — Dec 2022",
     track: "product",
-    highlights: ["Idempotent submissions", "NFC / USSD rails", "Aid transparency", "Offline-first resilience"],
-    seniority: "mid",
-    stack: ["Idempotency keys", "Offline-first", "Mobile UX", "Audit trails"],
-    systems: ["Duplicate-proof aid disbursement", "Verifiable delivery receipts"]
-  },
-  {
-    company: "Google Africa Developer Scholarship",
-    type: "Bootcamp",
-    role: "Frontend Development Trainee",
-    duration: "Nov 2020 — May 2021",
-    description:
-      "Front-end specialization with industry mentors — where the professional trajectory began. HTML, CSS, JavaScript and modern web fundamentals, now applied at production scale.",
-    track: "ecosystem",
-    highlights: ["Mentored", "Web fundamentals"],
+    description: "Assisted in building and maintaining user interfaces using Vue.js, ensuring responsiveness and smooth user experiences. Collaborated with senior developers to implement new features and optimize existing Vue components.",
+    highlights: ["Vue.js UI development", "Component optimization"],
     seniority: "early",
-    stack: ["JavaScript", "HTML/CSS"],
-    systems: []
-  },
-  {
-    company: "UN SDSN Youth — Campus Coordinator",
-    website: "https://www.sdgstudents.org",
-    type: "Voluntary",
-    role: "Campus Coordinator",
-    duration: "Aug 2020 — Dec 2022",
-    description:
-      "Global youth network for sustainable development — youth empowerment, innovation and knowledge exchange across campuses.",
-    track: "ecosystem",
-    highlights: ["Community leadership", "Sustainability advocacy"],
-    seniority: "early",
-    stack: [],
-    systems: []
-  },
-  {
-    company: "UNESCO SDG4Youth Network",
-    website: "https://www.sdgstudents.org",
-    type: "Voluntary",
-    role: "Network Member",
-    duration: "Nov 2021 — Present",
-    description:
-      "UNESCO-backed global platform (with the UN Secretary-General's Envoy on Youth) advancing Sustainable Development Goal 4 — quality education for all.",
-    track: "ecosystem",
-    highlights: ["SDG 4 · Quality education"],
-    seniority: "early",
-    stack: [],
-    systems: []
-  },
-  {
-    company: "Flutterwave · Trove · MyStash",
-    website: "https://flutterwave.com",
-    type: "Voluntary",
-    role: "Student Ambassador",
-    duration: "Jan 2021 — Jun 2022",
-    description:
-      "Ambassador for three of Nigeria leading fintechs — customer acquisition, community building and first-hand insight into the Nigerian fintech ecosystem.",
-    track: "ecosystem",
-    highlights: ["Fintech community", "Customer acquisition"],
-    seniority: "early",
-    stack: [],
-    systems: []
+    stack: ["Vue.js", "UI Development"],
+    systems: ["Responsive interfaces"],
   },
 ];
 
 export const projects: Project[] = [
   {
-    name: "EliteWholesalers",
-    category: "Full-stack Commerce",
-    website: "https://www.elitewholesalers.com.au",
-    description:
-      "Architected a full-stack e-commerce platform — high-performance storefront, dynamic catalogue, multi-step checkout and an admin dashboard with CRM, order tracking and financial analytics. Scalable APIs with Stripe webhooks and a zero-downtime Zoho integration.",
-    tools: ["Nuxt", "NestJS", "PostgreSQL", "Stripe", "Zoho CRM"],
-    xray: { budget: "~180 kB JS · LCP < 1.8s · zero-downtime deploys", architecture: "Nuxt SSR + NestJS modular monolith; Stripe webhooks via HMAC verification, queue ingestion, outbox-emitted events", tradeoff: "SSR vs SSG — SSR: dynamic catalogue; webhook ingestion returns 202 fast, workers chunk+embed with DLQ + idempotency keys" },
-  },
-  {
     name: "Badge",
     category: "Hiring Platform",
     website: "https://www.connectwithbadge.com",
     description:
-      "Architected and built a full-stack hiring platform single-handedly — UI/UX from scratch, secure authentication, scalable backend architecture and streamlined CI/CD pipelines.",
-    tools: ["Next.js", "NestJS", "TypeScript", "CI/CD"],
-    xray: { budget: "~210 kB JS · Lighthouse perf 94", architecture: "Next.js App Router + NestJS; JWT access tokens + revocable refresh rotation; CI/CD blue-green rollouts", tradeoff: "Monorepo vs split repos — single deployable at team size; migrations use expand-and-contract with lock_timeout guards" },
+      "Architected and developed the full-stack hiring platform single-handedly using React.js and Nest.js, delivering a seamless end-to-end user experience. Designed intuitive UI/UX flows and interactions from scratch, ensuring a cohesive and user-friendly interface. Engineered the entire backend infrastructure, including secure authentication, scalable system architecture, and streamlined CI/CD deployment pipelines.",
+    tools: ["React.js", "Nest.js", "TypeScript", "CI/CD"],
+    xray: {
+      budget: "~210 kB JS · Lighthouse perf 94",
+      architecture: "Next.js App Router + NestJS; JWT access tokens + revocable refresh rotation; CI/CD blue-green rollouts",
+      tradeoff: "Monorepo vs split repos — single deployable at team size; migrations use expand-and-contract with lock_timeout guards",
+    },
+  },
+  {
+    name: "Elite Wholesalers",
+    category: "Full-stack Commerce",
+    website: "https://www.elitewholesalers.com.au",
+    description:
+      "Architected and developed a fullstack e-commerce platform featuring a high-performance storefront with dynamic catalog browsing, multi-step checkout, and real-time customer chat. Built a comprehensive Administrative Control Dashboard with CRUD catalog management, Cloudinary media workflows, order fulfillment tracking, CRM tools, and financial analytics. Engineered scalable backend API infrastructure in NestJS and PostgreSQL with Stripe webhooks, JWT authentication, order state machines, and real-time WebSockets.",
+    tools: ["Nuxt", "NestJS", "PostgreSQL", "Stripe", "WebSockets"],
+    xray: {
+      budget: "~180 kB JS · LCP < 1.8s · zero-downtime deploys",
+      architecture: "Nuxt SSR + NestJS modular monolith; Stripe webhooks via HMAC verification, queue ingestion, outbox-emitted events",
+      tradeoff: "SSR vs SSG — SSR: dynamic catalogue; webhook ingestion returns 202 fast, workers chunk+embed with DLQ + idempotency keys",
+    },
+  },
+  {
+    name: "Mride",
+    category: "Ride-hailing",
+    website: "https://www.mride.com",
+    description: "Designed the landing page for an indigenous, Lagos-based ride-hailing platform, focusing on creating a responsive and locally-tailored user experience.",
+    tools: ["Vue.js", "JavaScript", "Tailwind CSS"],
+    xray: { budget: "~95 kB JS · Lighthouse a11y 98", architecture: "Vue SSG landing; lazy-loaded media; ETag/stale-while-revalidate edge caching", tradeoff: "Landing-only scope — minimal payload by design; CDN-served static assets" },
   },
   {
     name: "QuickHire",
@@ -225,127 +184,156 @@ export const projects: Project[] = [
     website: "https://quickhire.vercel.app",
     github: "https://github.com/Realgreat01/quickhire-frontend",
     description:
-      "Full-stack job platform connecting seekers with employers — profile and résumé builder, real-time application tracking and a dedicated employer dashboard.",
+      "Designed and built the application - fullstack, QuickHire, a comprehensive job platform that connects job seekers with employers. Created a user-friendly profile and resume builder, enabling users to easily craft professional profiles and resumes. Designed an application tracking system, allowing users to monitor job applications in real-time. Built an employer dashboard for managing job postings, reviewing candidate applications, and facilitating communication.",
     tools: ["Vue.js", "Node.js", "Express", "MongoDB"],
     xray: { budget: "~165 kB JS · TTI < 2.5s on 3G", architecture: "Vue SPA + Express/MongoDB; cursor pagination instead of OFFSET; REST contracts validated in CI", tradeoff: "Realtime vs polling — polling won on infra cost; Playwright E2E gates auth + application flows" },
   },
   {
     name: "Henderson & Henderix",
     category: "Real Estate · Mobile",
-    website:
-      "https://play.google.com/store/apps/details?id=org.hendersonandhendrix.app",
+    website: "https://play.google.com/store/apps/details?id=org.hendersonandhendrix.app",
     description:
-      "An Airbnb-style real-estate platform for Nigeria with a real-time booking system — one codebase shipping seamlessly to web and mobile via Quasar and Capacitor.",
+      "HnHH is a real-estate platform like Airbnb for Nigerian and UK residents, enabling users to book and manage short-term accommodations easily with a real-time booking system. Built using Quasar and Capacitor, the app functions seamlessly as a web and mobile application, ensuring an optimised user experience across devices.",
     tools: ["Vue.js", "Quasar", "Capacitor", "TypeScript"],
-    xray: { budget: "~240 kB bundle · cold start < 3s", architecture: "Quasar + Capacitor single codebase; real-time booking via Redis locks + SELECT FOR UPDATE SKIP LOCKED semantics", tradeoff: "Native vs hybrid — hybrid acceptable; 10-minute seat holds expire via TTL, zero double-booking under k6 spike" },
-  },
-  {
-    name: "Syntrix",
-    category: "Social · Real-time",
-    website: "https://staging-buzz-chat.vercel.app",
-    github: "https://github.com/Realgreat01/chat-application-frontend",
-    description:
-      "Full-stack social application with effortless real-time connections — relationships, sharing and live presence powered by Socket.IO.",
-    tools: ["Node.js", "Socket.IO", "MongoDB", "Vue.js"],
-    xray: { budget: "~150 kB JS · socket reconnect p95 < 1.2s", architecture: "Vue client + Express/Socket.IO; Mongo fan-out; Nginx proxy_buffering off for streaming", tradeoff: "Socket.IO vs raw WS — library won on fallbacks and rooms; structured requestId logs across hops" },
+    xray: {
+      budget: "~240 kB bundle · cold start < 3s",
+      architecture: "Quasar + Capacitor single codebase; real-time booking via Redis locks + SELECT FOR UPDATE SKIP LOCKED semantics",
+      tradeoff: "Native vs hybrid — hybrid acceptable; 10-minute seat holds expire via TTL, zero double-booking under k6 spike",
+    },
   },
   {
     name: "Didiya",
     category: "Marketplace",
-    website: "http://didiya.vercel.app/",
-    description:
-      "Connects QSRs, agro producers and grocery stores with consumers buying unsold food at discounted prices — reducing waste, one order at a time.",
+    website: "https://www.mydidiya.com/",
+    description: "Didiya connects Quick Service Restaurants (QSRs), agro-food producers, and grocery stores with consumers looking to buy unsold food at discounted prices.",
     tools: ["Nuxt", "TypeScript", "Pinia", "Tailwind CSS"],
     xray: { budget: "~120 kB JS · LCP < 1.4s", architecture: "Nuxt SSG + Pinia; inventory via static regeneration; cache-aside with TTL jitter on hot reads", tradeoff: "SSG vs API-heavy — SSG: hourly freshness; Redis semantic caching for repeat queries" },
   },
   {
-    name: "Mride",
-    category: "Ride-hailing",
-    website: "https://m.mride.org",
+    name: "Syntrix",
+    category: "Social · Real-time",
+    website: "https://syntrix.vercel.app",
+    github: "https://github.com/Realgreat01/chat-application-frontend",
     description:
-      "Landing experience for an indigenous, Lagos-based ride-hailing platform — highly responsive and locally tailored to its market.",
-    tools: ["Vue.js", "JavaScript", "Tailwind CSS"],
-    xray: { budget: "~95 kB JS · Lighthouse a11y 98", architecture: "Vue SSG landing; lazy-loaded media; ETag/stale-while-revalidate edge caching", tradeoff: "Landing-only scope — minimal payload by design; CDN-served static assets" },
-  },
-  {
-    name: "Divest",
-    category: "Crypto · Fintech",
-    website: "https://divest-landing-page.vercel.app",
-    description:
-      "Landing page for a Nigerian crypto-conversion company — convert crypto to fiat and credit any bank account instantly.",
-    tools: ["Vue.js", "TypeScript", "Tailwind CSS"],
-    xray: { budget: "~80 kB JS · CLS 0.00", architecture: "Vue + TS SSG; single-purpose conversion landing; CSP + strict headers", tradeoff: "Zero runtime state — every byte intentional; security headers enforced" },
-  },
-  {
-    name: "Job Listing App",
-    category: "Open Source",
-    website: "https://static-job.vercel.app/",
-    github: "https://github.com/Realgreat01/static-job-listings-master",
-    description:
-      "A data-driven front-end that filters job postings by company and role — a Frontend Mentor challenge mastered end to end.",
-    tools: ["HTML", "JavaScript", "JSON", "SCSS"],
-    xray: { budget: "~60 kB JS · JSON-only, no framework lock-in", architecture: "Vanilla JS + SCSS; JSON-driven filter state machine; Zod-style schema validation in CI", tradeoff: "Framework-free on purpose — data-handling drill; contract-tested payloads" },
+      "Syntrix, a chat application with a modern UI using VueJs and NodeJS, ensuring seamless performance across desktop and mobile. Established real-time messaging with Websockets (Socket.io), enabling instant communication and increasing user engagement by 50%. Integrated content-sharing features allow users to post updates, content, and links for more interactive, multimedia-rich communication.",
+    tools: ["Node.js", "Socket.IO", "MongoDB", "Vue.js"],
+    xray: { budget: "~150 kB JS · socket reconnect p95 < 1.2s", architecture: "Vue client + Express/Socket.IO; Mongo fan-out; Nginx proxy_buffering off for streaming", tradeoff: "Socket.IO vs raw WS — library won on fallbacks and rooms; structured requestId logs across hops" },
   },
 ];
 
 export const skillGroups = [
   {
-    label: "AI & Agent Systems",
+    label: "Core Languages",
     items: [
-      { name: "Production RAG (pgvector hybrid)", level: 90 },
-      { name: "Bounded agents + MCP", level: 88 },
-      { name: "LLM evals & golden datasets", level: 86 },
-      { name: "Structured outputs (Zod/JSON Schema)", level: 92 },
-      { name: "SSE streaming + provider failover", level: 85 },
-      { name: "Langfuse / OTel tracing", level: 84 },
+      { name: "JavaScript", level: 95, icon: "i-logos-javascript" },
+      { name: "TypeScript", level: 94, icon: "i-logos-typescript-icon" },
+      { name: "Golang", level: 75, icon: "i-devicon-go" },
+      { name: "Python", level: 70, icon: "i-logos-python" },
+      // { name: "C#", level: 65, icon: "i-logos-c-sharp" },
+      { name: "HTML5", level: 95, icon: "i-devicon-html5" },
+      { name: "CSS3", level: 95, icon: "i-devicon-css3" },
+      { name: "PHP", level: 60, icon: "i-logos-php" },
     ],
   },
   {
-    label: "Infrastructure & Reliability",
+    label: "Frontend Ecosystem",
     items: [
-      { name: "Docker multi-stage / distroless", level: 92 },
-      { name: "Docker Compose stacks + healthchecks", level: 90 },
-      { name: "CI/CD (GitHub Actions, blue-green)", level: 88 },
-      { name: "Terraform / IaC", level: 82 },
-      { name: "Prometheus + Grafana golden signals", level: 84 },
-      { name: "Chaos testing (Testcontainers)", level: 82 },
+      { name: "React.js", level: 90, icon: "i-logos-react" },
+      { name: "Vue.js", level: 95, icon: "i-logos-vue" },
+      { name: "Next.js", level: 88, icon: "i-logos-nextjs-icon" },
+      { name: "Angular", level: 94, icon: "i-logos-angular-icon" },
+      { name: "Nuxt.js", level: 92, icon: "i-logos-nuxt-icon" },
+      { name: "Quasar", level: 85, icon: "i-devicon-quasar" },
+      { name: "TailwindCSS", level: 92, icon: "i-logos-tailwindcss-icon" },
+      { name: "SCSS", level: 90, icon: "i-logos-sass" },
+      { name: "Redux", level: 85, icon: "i-logos-redux" },
+      { name: "Zustand", level: 80, icon: "i-lucide-box" },
+      { name: "Pinia", level: 90, icon: "i-logos-pinia" },
+      { name: "Framer Motion", level: 85, icon: "i-simple-icons-framer" },
+      { name: "Playwright critical-path E2E", level: 86, icon: "i-logos-playwright" },
+      { name: "Performance budgets", level: 92, icon: "i-lucide-zap" },
+      { name: "OAuth2/OIDC", level: 84, icon: "i-lucide-shield" },
+      { name: "Three.js", level: 88, icon: "i-simple-icons-threedotjs" },
+      { name: "WebGL", level: 88, icon: "i-devicon-webgl" },
+      { name: "GSAP", level: 88, icon: "i-logos-gsap-dark" },
+      { name: "Accessibility - (WCAG)", level: 90, icon: "i-lucide-accessibility" },
+    ],
+  },
+  {
+    label: "Engineering & DevOps",
+    items: [
+      { name: "Docker", level: 90, icon: "i-logos-docker-icon" },
+      { name: "Git", level: 95, icon: "i-logos-git-icon" },
+      { name: "GitHub Actions", level: 85, icon: "i-logos-github-actions" },
+      // { name: "Jenkins", level: 75, icon: "i-logos-jenkins" },
+      { name: "Playwright", level: 85, icon: "i-logos-playwright" },
+      { name: "Cypress", level: 80, icon: "i-logos-cypress-icon" },
+      { name: "Prometheus", level: 82, icon: "i-logos-prometheus" },
+      { name: "Grafana", level: 82, icon: "i-logos-grafana" },
+      { name: "Terraform", level: 80, icon: "i-logos-terraform-icon" },
+      { name: "Kubernetes", level: 70, icon: "i-logos-kubernetes" },
+      { name: "k6 Load Testing", level: 83, icon: "i-logos-grafana" },
+    ],
+  },
+  {
+    label: "Backend & Cloud",
+    items: [
+      { name: "GoFiber", level: 75, icon: "i-logos-go" },
+      { name: "Node.js", level: 90, icon: "i-logos-nodejs" },
+      { name: "NestJS", level: 88, icon: "i-logos-nestjs" },
+      { name: "ExpressJS", level: 88, icon: "i-thesvg-color-express" },
+      { name: "Laravel", level: 70, icon: "i-logos-laravel" },
+      { name: "Supabase", level: 75, icon: "i-logos-supabase-icon" },
+      { name: "Firebase", level: 80, icon: "i-logos-firebase-icon" },
+      { name: "MongoDB", level: 85, icon: "i-logos-mongodb-icon" },
+      { name: "PostgreSQL", level: 88, icon: "i-logos-postgresql" },
+      { name: "MySQL", level: 88, icon: "i-logos-mysql-icon" },
+      { name: "Redis", level: 87, icon: "i-logos-redis" },
+      { name: "WebSockets", level: 88, icon: "i-simple-icons-socketdotio" },
+    ],
+  },
+  {
+    label: "AI & Agent Systems",
+    items: [
+      { name: "Production RAG (pgvector)", level: 90, icon: "i-thesvg-pinecone" },
+      { name: "Bounded agents + MCP", level: 88, icon: "i-lucide-bot" },
+      { name: "LLM evals & golden datasets", level: 86, icon: "i-lucide-flask-conical" },
+      { name: "Structured outputs (Zod)", level: 92, icon: "i-lucide-file-code" },
+      { name: "SSE streaming", level: 85, icon: "i-lucide-radio" },
+      { name: "Langfuse / OTel tracing", level: 84, icon: "i-lucide-activity" },
     ],
   },
   {
     label: "Data & Async Engineering",
     items: [
-      { name: "PostgreSQL internals (EXPLAIN, MVCC)", level: 88 },
-      { name: "Redis caching, locks, Pub/Sub", level: 87 },
-      { name: "BullMQ / event-driven workers", level: 86 },
-      { name: "Idempotency keys + outbox pattern", level: 85 },
-      { name: "PgBouncer / connection pooling", level: 80 },
-      { name: "k6 load & spike testing", level: 83 },
+      { name: "PostgreSQL internals", level: 88, icon: "i-logos-postgresql" },
+      { name: "Redis caching & locks", level: 87, icon: "i-logos-redis" },
+      { name: "BullMQ / event-driven workers", level: 86, icon: "i-lucide-cpu" },
+      { name: "Idempotency keys + outbox", level: 85, icon: "i-lucide-key" },
+      { name: "PgBouncer / connection pooling", level: 80, icon: "i-lucide-database" },
+      { name: "k6 load & spike testing", level: 83, icon: "i-devicon-k6" },
     ],
   },
   {
-    label: "Frontend Craft",
+    label: "Infrastructure Patterns",
     items: [
-      { name: "TypeScript across Vue/Nuxt/React", level: 94 },
-      { name: "Playwright critical-path E2E", level: 86 },
-      { name: "Performance budgets (Core Web Vitals)", level: 92 },
-      { name: "OAuth2/OIDC + security headers", level: 84 },
-      { name: "Three.js / WebGL / GSAP (when it earns)", level: 88 },
-      { name: "Accessibility (WCAG) by default", level: 90 },
+      { name: "Multi-stage Docker builds", level: 92, icon: "i-logos-docker-icon" },
+      { name: "Docker Compose stacks", level: 90, icon: "i-logos-docker-icon" },
+      { name: "CI/CD (blue-green deploys)", level: 88, icon: "i-logos-github-actions" },
+      { name: "Terraform / IaC", level: 82, icon: "i-logos-terraform-icon" },
+      { name: "Prometheus + Grafana", level: 84, icon: "i-logos-prometheus" },
+      // { name: "Chaos testing", level: 82, icon: "i-lucide-zap" },
     ],
   },
 ];
 
-export const marqueeSkills = [
-  "TypeScript", "Vue", "Nuxt", "React", "Next.js", "NestJS", "Node.js",
-  "PostgreSQL", "Three.js", "WebGL", "GSAP", "Tailwind CSS", "Pinia",
-  "Socket.IO", "Prisma", "LangChain", "Figma", "CI/CD",
-];
+export const marqueeSkills = ["TypeScript", "Vue", "Nuxt", "React", "Next.js", "NestJS", "Node.js", "PostgreSQL", "Three.js", "WebGL", "GSAP", "Tailwind CSS", "Pinia", "Socket.IO", "Prisma", "LangChain", "Figma", "CI/CD"];
 
 export const stats = [
-  { value: 6, suffix: "+", label: "Years shipping production systems" },
-  { value: 12, suffix: "+", label: "Companies & organisations served" },
-  { value: 30, suffix: "+", label: "Systems engineered end-to-end" },
-  { value: 12, suffix: "", label: "AI, fintech & infra systems shipped" },
+  { value: 5, suffix: "+", label: "Years shipping production systems" },
+  { value: 8, suffix: "+", label: "Companies & organisations served" },
+  { value: 20, suffix: "+", label: "Systems engineered end-to-end" },
+  { value: 10, suffix: "", label: "AI, fintech & infra systems shipped" },
 ];
 
 export const socials = [
@@ -355,5 +343,4 @@ export const socials = [
   { label: "WhatsApp", href: "https://wa.me/+2347062215229" },
 ];
 
-export const resumeUrl =
-  "https://docs.google.com/document/d/1z3uvFi0vpAvjmE5xLonME9oJE3Z0azmApXrixaR31PM/edit?usp=sharing";
+export const resumeUrl = "https://docs.google.com/document/d/1z3uvFi0vpAvjmE5xLonME9oJE3Z0azmApXrixaR31PM/edit?usp=sharing";
