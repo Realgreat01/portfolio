@@ -1,7 +1,7 @@
 <template>
   <div class="mx-auto max-w-3xl px-6 py-12">
     <!-- Header -->
-    <header class="mb-12 text-center">
+    <header class="reveal mb-12 text-center">
       <div class="mb-6 inline-block h-40 w-40 overflow-hidden rounded-full border-2 border-gray-200 dark:border-zinc-800">
         <img src="/profile-picture.jpeg" alt="Samson O. Ikuomenisan" class="h-full w-full object-cover" />
       </div>
@@ -17,7 +17,7 @@
     </header>
 
     <!-- Bio -->
-    <section class="animate-fade-in prose prose-gray dark:prose-invert mb-12 max-w-none">
+    <section class="reveal prose prose-gray dark:prose-invert mb-12 max-w-none">
       <p>
         I'm a <strong>senior full-stack and AI systems engineer</strong> with 4+ years of experience shipping production software across fintech, AI automation, and infrastructure. I build systems that are <strong>fast, tested, observable, and actually deployed</strong> — not prototypes that sit in
         staging forever.
@@ -36,10 +36,10 @@
       </p>
     </section>
 
-    <hr class="my-8 border-gray-200 dark:border-zinc-800" />
+    <hr class="reveal my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Skills -->
-    <section class="mb-12">
+    <section class="reveal mb-12">
       <h2 class="mb-6 font-[Newsreader] text-2xl font-semibold">Skills</h2>
       <div class="space-y-6">
         <div v-for="group in skillGroups" :key="group.label">
@@ -54,10 +54,10 @@
       </div>
     </section>
 
-    <hr class="my-8 border-gray-200 dark:border-zinc-800" />
+    <hr class="reveal my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Experience -->
-    <section class="mb-12">
+    <section class="reveal mb-12">
       <h2 class="mb-6 font-[Newsreader] text-2xl font-semibold">Experience</h2>
       <div class="space-y-8">
         <div v-for="exp in experiences" :key="exp.company" class="border-b border-gray-200 pb-8 last:border-0 dark:border-zinc-800">
@@ -76,10 +76,10 @@
       </div>
     </section>
 
-    <hr class="my-8 border-gray-200 dark:border-zinc-800" />
+    <hr class="reveal my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Projects -->
-    <section class="mb-12">
+    <section class="reveal mb-12">
       <h2 class="mb-6 font-[Newsreader] text-2xl font-semibold">Case Studies</h2>
       <div class="space-y-8">
         <div v-for="project in flagshipProjects" :key="project.name" class="border-b border-gray-200 pb-8 last:border-0 dark:border-zinc-800">
@@ -128,10 +128,10 @@
       </div>
     </section>
 
-    <hr class="my-8 border-gray-200 dark:border-zinc-800" />
+    <hr class="reveal my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Find me on -->
-    <section class="mb-12">
+    <section class="reveal mb-12">
       <p class="mb-4 text-gray-600 dark:text-gray-400">Find me on</p>
       <div class="flex flex-wrap gap-4">
         <a href="https://github.com/Realgreat01" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-gray-600 transition hover:text-brand dark:text-gray-400">
@@ -154,7 +154,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-gray-200 pt-8 text-center text-sm text-gray-500 dark:border-zinc-800 dark:text-gray-500">
+    <footer class="reveal border-t border-gray-200 pt-8 text-center text-sm text-gray-500 dark:border-zinc-800 dark:text-gray-500">
       <p class="mb-1">© {{ new Date().getFullYear() }} Samson O. Ikuomenisan</p>
       <p>Open to senior roles and consulting</p>
     </footer>
@@ -163,6 +163,8 @@
 
 <script setup lang="ts">
 import { experiences, projects, skillGroups, resumeUrl } from "~/data/portfolio";
+
+useRevealOnScroll();
 
 const flagshipProjects = projects.slice(0, 3);
 const otherProjects = projects.slice(3);
@@ -176,17 +178,23 @@ useSeoMeta({
 </script>
 
 <style>
-@keyframes fade-in {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+/* Scroll-reveal: sections fade + rise as they enter the viewport */
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.5s ease-out,
+    transform 0.5s ease-out;
 }
-.animate-fade-in {
-  animation: fade-in 0.6s ease-out forwards;
+.reveal-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 </style>
