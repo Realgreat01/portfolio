@@ -19,7 +19,8 @@
     <!-- Bio -->
     <section class="animate-fade-in prose prose-gray dark:prose-invert mb-12 max-w-none">
       <p>
-        I'm a <strong>senior full-stack and AI systems engineer</strong> with 4+ years of experience shipping production software across fintech, AI automation, and infrastructure. I build systems that are <strong>fast, tested, observable, and actually deployed</strong> — not prototypes that sit in staging forever.
+        I'm a <strong>senior full-stack and AI systems engineer</strong> with 4+ years of experience shipping production software across fintech, AI automation, and infrastructure. I build systems that are <strong>fast, tested, observable, and actually deployed</strong> — not prototypes that sit in
+        staging forever.
       </p>
       <p>
         My work spans the full stack: <strong>Vue 3 and TypeScript frontends</strong>, <strong>Node.js and Python backends</strong>, <strong>PostgreSQL and Redis data layers</strong>, and <strong>Docker/Terraform infrastructure</strong>. I'm currently founding
@@ -30,7 +31,8 @@
         leadership roles—including campus coordination for Google Africa Developer Scholarship and UNESCO SDG4Youth Network.
       </p> -->
       <p>
-        I instrument what I ship: structured logging, Prometheus metrics, load testing with k6, and eval suites gating every prompt change in CI. Aside from software engineering, I hold a degree in Dentistry and Dental Surgery — and I'm deeply interested in companies working at the intersection of AI and healthcare.
+        I instrument what I ship: structured logging, Prometheus metrics, load testing with k6, and eval suites gating every prompt change in CI. Aside from software engineering, I hold a degree in Dentistry and Dental Surgery — and I'm deeply interested in companies working at the intersection of
+        AI and healthcare.
       </p>
     </section>
 
@@ -118,7 +120,7 @@
       <div class="mt-8">
         <p class="mb-3 text-sm font-semibold text-gray-700 dark:text-gray-300">More projects</p>
         <ul class="space-y-2">
-          <li v-for="project in otherProjects" :key="project.name" class="flex flex-wrap items-baseline justify-between gap-2 text-sm">
+          <li v-for="project in otherProjects" :key="project.name" class="text-xs flex flex-wrap items-baseline justify-between gap-2 md:text-sm">
             <a :href="project.website" target="_blank" rel="noopener" class="font-medium text-gray-700 transition hover:text-brand dark:text-gray-300">{{ project.name }} <span class="text-brand">↗</span></a>
             <span class="text-gray-500 dark:text-gray-500">{{ project.category }}</span>
           </li>

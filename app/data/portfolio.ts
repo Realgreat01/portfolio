@@ -95,7 +95,7 @@ export const experiences: Experience[] = [
     duration: "Aug 2023 — May 2024",
     track: "product",
     description:
-      "Worked with a team to upgrade the platform from Nuxt 2 to Nuxt 3, enhancing the user interface and boosting performance. Developed an AI-driven farm monitoring system, enabling farmers to track multiple farms in real time and make quicker, data-backed decisions. Built key features like farm mapping, organisation accounts, and landing pages, expanding platform functionality and supporting new clients.",
+      'Upgraded the platform from Nuxt 2 to Nuxt 3 and built an AI-driven farm monitoring system — farm mapping, organisation accounts, and real-time tracking for faster, data-backed decisions.',
     highlights: ["Nuxt 2 → Nuxt 3 upgrade", "AI-driven monitoring", "Farm mapping features"],
     seniority: "mid",
     stack: ["Nuxt 3", "AI", "Real-time tracking"],
@@ -108,7 +108,7 @@ export const experiences: Experience[] = [
     duration: "Apr 2023 — Jan 2024",
     track: "product",
     description:
-      "Developed and optimised a REST API with ExpressJS and MongoDB for a migrant-focused application, improving performance with secure authentication and authorisation. Integrated GeoLocation tracking for real-time monitoring, boosting location-based interactions and user engagement among users. Introduced a dynamic reward system, increasing user retention through activity-based points, and encouraging consistent platform use. Implemented real-time communication via WebSockets, enhancing interaction and providing instant updates between users.",
+      'Built a REST API (ExpressJS/MongoDB) with secure auth, GeoLocation tracking, WebSockets for real-time messaging, and a points-based reward system that lifted retention.',
     highlights: ["REST API optimization", "GeoLocation tracking", "Real-time WebSockets"],
     seniority: "mid",
     stack: ["ExpressJS", "MongoDB", "WebSockets", "GeoLocation"],
@@ -122,7 +122,7 @@ export const experiences: Experience[] = [
     duration: "Nov 2023 — Oct 2024",
     track: "product",
     description:
-      "Led the platform transition from Nuxt 2 to Nuxt 3, shipping the new UI in phases with zero regression in production. Translated brand and design systems into a reusable component set, and owned release stability alongside cross-functional teams.",
+      'Led the Nuxt 2 → Nuxt 3 migration, shipping the new UI in phases with zero production regressions, and turned the design system into a reusable component set.',
     highlights: ["Nuxt 2 → Nuxt 3 migration", "Figma to UI implementation", "Platform stability"],
     seniority: "mid",
     stack: ["Nuxt 3", "Figma", "Responsive UI"],
