@@ -16,8 +16,9 @@ export default defineConfig({
     presetTypography(),
     presetWebFonts({
       fonts: {
-        sans: "Inter:400,500,600,700",
-        mono: "JetBrains Mono:400,500,600",
+        sans: "Sora:400,500,600,700",
+  display: "Newsreader:500,600,700",
+        mono: "IBM Plex Mono:400,500,600",
       },
     }),
   ],

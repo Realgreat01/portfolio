@@ -39,7 +39,7 @@ export const experiences: Experience[] = [
     duration: "2026",
     track: "product",
     description:
-      "Orchestrated the migration of the enterprise codebase from Vuetify 2 to a custom TypeScript-based UI framework, increasing system maintainability by 45% and reducing build-time errors by 60%. Resolved 150+ critical UI/UX bugs through cross-functional collaboration with QA and Design teams, resulting in a 25% increase in user retention and improved product stability. Implemented a phased migration strategy that prioritized critical user flows over a total rewrite, successfully balancing speed-to-market with a 40% reduction in technical debt.",
+      "Migrated enterprise codebase from Vuetify 2 to custom TypeScript UI framework; resolved 150+ UI/UX bugs; reduced technical debt 40%.",
     highlights: ["Vuetify 2 → TypeScript migration", "150+ UI/UX bugs resolved", "40% technical debt reduction"],
     seniority: "senior",
     stack: ["TypeScript", "Vue.js", "UI Framework"],
@@ -53,7 +53,7 @@ export const experiences: Experience[] = [
     duration: "Oct 2025 — Mar 2026",
     track: "product",
     description:
-      "Architected core features for the GoalMatic AI platform using LLM-driven prompts, achieving a 50% faster automated website generation rate for over 10,000 users. Led end-to-end development of an AI-powered financial advisory app, improving data visualisation processing speeds by 35% through optimised real-time engines. Developed a reusable custom component library that reduced the feature development cycle by 30% and ensured 100% design consistency across multiple AI products.",
+      "Built core AI platform features with LLM-driven prompts gated by eval suites in CI; developed reusable component library; improved data visualisation speeds 35%.",
     highlights: ["50% faster website generation", "35% faster data visualisation", "Reusable component library"],
     seniority: "senior",
     stack: ["LLM", "AI Platform", "Component Library"],
@@ -67,7 +67,7 @@ export const experiences: Experience[] = [
     duration: "Feb 2025 — Jul 2025",
     track: "product",
     description:
-      "Developed a scalable REST API with Node.js, NestJS, and MongoDB for Wuluhub, an agro-tech platform in Sierra Leone, improving cross-module communication. Implemented secure multi-role authentication with NestJS Guards and JWT, enhancing platform security. Integrated real-time data tracking and built a dynamic marketplace, enabling seamless transactions and better decision-making for farmers, investors, and buyers. Implemented a secure payment system to drive increased transaction volumes and market accessibility.",
+      "Developed scalable REST API with Node.js/NestJS/MongoDB for agro-tech platform; implemented multi-role auth, real-time marketplace, and Docker-based deployment with structured logging.",
     highlights: ["Scalable REST API", "Multi-role authentication", "Real-time marketplace"],
     seniority: "senior",
     stack: ["Node.js", "NestJS", "MongoDB", "JWT"],
@@ -81,7 +81,7 @@ export const experiences: Experience[] = [
     duration: "Jun 2024 — Feb 2025",
     track: "product",
     description:
-      "Implemented a robust micro-frontend architecture using Vue.js and React.js, which decoupled core services and allowed for independent scaling, resulting in a 20% improvement in application load times. Led the development of applications like Vendors, Customers, Admin apps as well as the GreepPay, and Greep Ambassadors applications, automating essential workflows and boosting operational efficiency. Proactively identify, communicate, and resolve inconsistencies or ambiguities in design specifications, ensuring all UI elements adhere to established design systems and accessibility standards.",
+      "Built borderless payment frontend with Vue 3, TypeScript and UnoCSS; implemented secure checkout flows and real-time transaction tracking.",
     highlights: ["Micro-frontend architecture", "20% faster load times", "Multiple app development"],
     seniority: "senior",
     stack: ["Vue.js", "React.js", "Micro-frontend", "Tailwind CSS"],
@@ -122,7 +122,7 @@ export const experiences: Experience[] = [
     duration: "Nov 2023 — Oct 2024",
     track: "product",
     description:
-      "Collaborated with the team to transition the platform from Nuxt 2 to Nuxt 3, enhancing the user interface and boosting performance. Implemented complex Figma designs into functional and responsive UIs, ensuring alignment with brand guidelines. Worked with cross-functional teams to maintain platform stability and deliver seamless updates and new features with advanced securities.",
+      "Led the platform transition from Nuxt 2 to Nuxt 3, shipping the new UI in phases with zero regression in production. Translated brand and design systems into a reusable component set, and owned release stability alongside cross-functional teams.",
     highlights: ["Nuxt 2 → Nuxt 3 migration", "Figma to UI implementation", "Platform stability"],
     seniority: "mid",
     stack: ["Nuxt 3", "Figma", "Responsive UI"],
@@ -135,7 +135,7 @@ export const experiences: Experience[] = [
     role: "Junior Developer",
     duration: "Aug 2022 — Dec 2022",
     track: "product",
-    description: "Assisted in building and maintaining user interfaces using Vue.js, ensuring responsiveness and smooth user experiences. Collaborated with senior developers to implement new features and optimize existing Vue components.",
+    description: "Shipped user-facing Vue.js features and optimised existing components for responsiveness and performance as part of a product team.",
     highlights: ["Vue.js UI development", "Component optimization"],
     seniority: "early",
     stack: ["Vue.js", "UI Development"],
@@ -144,6 +144,32 @@ export const experiences: Experience[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    name: "CadenceAI",
+    category: "AI · Content Engine",
+    website: "https://cadence.drcodes.dev",
+    description:
+      "A content engine that writes in your voice: trained on your past writing, it generates on-brand drafts, keeps a style fingerprint across outputs, and streams results over SSE. Built as an AI product I run end-to-end — model prompts, eval passes, and the product surface around them.",
+    tools: ["TypeScript", "Next.js", "AI", "SSE"],
+    xray: {
+      budget: "streamed first token fast · prompts gated by eval passes",
+      architecture: "Next.js front + AI services; style fingerprinting from user corpus; SSE streaming responses",
+      tradeoff: "Fine-tuning vs few-shot style conditioning — conditioning won: instant onboarding, no per-user training cost",
+    },
+  },
+  {
+    name: "Verix Innovations",
+    category: "AI · RAG Infrastructure",
+    website: "https://www.verixinnovations.com",
+    description:
+      "Co-founding Verix, building RAG products on pgvector hybrid search over Terraform-provisioned infrastructure. Designed the retrieval layer (pgvector + keyword hybrid ranking), the async ingestion pipeline, and the eval harness gating every prompt change in CI. I instrument what ships: Prometheus metrics, k6 load tests, and Langfuse tracing on every agent call.",
+    tools: ["TypeScript", "PostgreSQL", "pgvector", "Terraform", "Docker"],
+    xray: {
+      budget: "hybrid retrieval p95 < 400ms · eval suites gate every prompt change",
+      architecture: "Terraform-provisioned infra; pgvector hybrid search; async ingestion workers with outbox + idempotency keys",
+      tradeoff: "Managed vector DB vs pgvector — Postgres won: one system to back up, transactional consistency, no extra vendor",
+    },
+  },
   {
     name: "Badge",
     category: "Hiring Platform",
@@ -230,10 +256,7 @@ export const skillGroups = [
       { name: "Golang", level: 75, icon: "i-devicon-go" },
       { name: "Python", level: 70, icon: "i-logos-python" },
       // { name: "C#", level: 65, icon: "i-logos-c-sharp" },
-      { name: "HTML5", level: 95, icon: "i-devicon-html5" },
-      { name: "CSS3", level: 95, icon: "i-devicon-css3" },
-      { name: "PHP", level: 60, icon: "i-logos-php" },
-    ],
+                ],
   },
   {
     label: "Frontend Ecosystem",
@@ -241,10 +264,8 @@ export const skillGroups = [
       { name: "React.js", level: 90, icon: "i-logos-react" },
       { name: "Vue.js", level: 95, icon: "i-logos-vue" },
       { name: "Next.js", level: 88, icon: "i-logos-nextjs-icon" },
-      { name: "Angular", level: 94, icon: "i-logos-angular-icon" },
-      { name: "Nuxt.js", level: 92, icon: "i-logos-nuxt-icon" },
-      { name: "Quasar", level: 85, icon: "i-devicon-quasar" },
-      { name: "TailwindCSS", level: 92, icon: "i-logos-tailwindcss-icon" },
+          { name: "Nuxt.js", level: 92, icon: "i-logos-nuxt-icon" },
+          { name: "TailwindCSS", level: 92, icon: "i-logos-tailwindcss-icon" },
       { name: "SCSS", level: 90, icon: "i-logos-sass" },
       { name: "Redux", level: 85, icon: "i-logos-redux" },
       { name: "Zustand", level: 80, icon: "i-lucide-box" },
@@ -263,12 +284,10 @@ export const skillGroups = [
     label: "Engineering & DevOps",
     items: [
       { name: "Docker", level: 90, icon: "i-logos-docker-icon" },
-      { name: "Git", level: 95, icon: "i-logos-git-icon" },
-      { name: "GitHub Actions", level: 85, icon: "i-logos-github-actions" },
+          { name: "GitHub Actions", level: 85, icon: "i-logos-github-actions" },
       // { name: "Jenkins", level: 75, icon: "i-logos-jenkins" },
       { name: "Playwright", level: 85, icon: "i-logos-playwright" },
-      { name: "Cypress", level: 80, icon: "i-logos-cypress-icon" },
-      { name: "Prometheus", level: 82, icon: "i-logos-prometheus" },
+          { name: "Prometheus", level: 82, icon: "i-logos-prometheus" },
       { name: "Grafana", level: 82, icon: "i-logos-grafana" },
       { name: "Terraform", level: 80, icon: "i-logos-terraform-icon" },
       { name: "Kubernetes", level: 70, icon: "i-logos-kubernetes" },

@@ -2,38 +2,43 @@
   <div class="mx-auto max-w-3xl px-6 py-12">
     <!-- Header -->
     <header class="mb-12 text-center">
-      <div class="mb-6 inline-block h-24 w-24 overflow-hidden rounded-full border-2 border-gray-200 dark:border-zinc-800">
-        <img src="https://avatars.githubusercontent.com/Realgreat01" alt="Samson O. Ikuomenisan" class="h-full w-full object-cover" />
+      <div class="mb-6 inline-block h-40 w-40 overflow-hidden rounded-full border-2 border-gray-200 dark:border-zinc-800">
+        <img src="/profile-picture.jpeg" alt="Samson O. Ikuomenisan" class="h-full w-full object-cover" />
       </div>
-      <h1 class="mb-2 text-4xl font-bold tracking-tight">Samson O. Ikuomenisan</h1>
+      <h1 class="mb-2 font-[Newsreader] text-4xl font-bold tracking-tight">Samson O. Ikuomenisan</h1>
       <p class="text-lg text-gray-600 dark:text-gray-400">Senior Full-Stack & AI Systems Engineer</p>
-      <p class="mt-1 text-sm text-gray-500 dark:text-gray-500">Lagos, Nigeria · UTC+1</p>
- <div class="mt-4 flex justify-center">
- <a :href="resumeUrl" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded border border-gray-300 px-4 py-2 text-sm transition hover:border-brand hover:text-brand dark:border-zinc-700">
- <span class="i-lucide-file-text h-4 w-4"></span>
- Resume
- </a>
- </div>
+      <p class="mt-1 text-sm text-gray-500 dark:text-gray-500">Nigeria · UTC+1</p>
+      <div class="mt-4 flex justify-center">
+        <a :href="resumeUrl" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded border border-gray-300 px-4 py-2 text-sm transition hover:border-brand hover:text-brand dark:border-zinc-700">
+          <span class="i-lucide-file-text h-4 w-4"></span>
+          Resume
+        </a>
+      </div>
     </header>
 
     <!-- Bio -->
-    <section class="prose prose-gray dark:prose-invert mb-12 max-w-none">
+    <section class="animate-fade-in prose prose-gray dark:prose-invert mb-12 max-w-none">
       <p>
-        I'm a senior full-stack engineer focused on building production systems that are
-        <strong>fast, tested, and actually shipped</strong>. I work on AI platforms, fintech backends, and the infrastructure they run on — containers, IaC, evals in CI.
+        I'm a <strong>senior full-stack and AI systems engineer</strong> with 4+ years of experience shipping production software across fintech, AI automation, and infrastructure. I build systems that are <strong>fast, tested, observable, and actually deployed</strong> — not prototypes that sit in staging forever.
       </p>
       <p>
-        Currently founding <a href="https://www.verixinnovations.com" target="_blank" rel="noopener" class="text-brand hover:underline">Verix Innovations</a>, a studio shipping RAG products on pgvector hybrid search over Terraform-provisioned infra. Previously built GreepPay's borderless payment
-        frontend, Goalmatic's AI automation platform, and SabInovates' event-driven voice-AI backend.
+        My work spans the full stack: <strong>Vue 3 and TypeScript frontends</strong>, <strong>Node.js and Python backends</strong>, <strong>PostgreSQL and Redis data layers</strong>, and <strong>Docker/Terraform infrastructure</strong>. I'm currently founding
+        <a href="https://www.verixinnovations.com" target="_blank" rel="noopener" class="text-brand hover:underline">Verix Innovations</a>, where we're building RAG products on pgvector hybrid search over Terraform-provisioned infrastructure.
       </p>
-      <p>I instrument what I ship: structured requestId logs, Prometheus golden signals, k6 before/after benchmarks, and eval suites gating every prompt change in CI.</p>
+      <!-- <p>
+        Previously, I led frontend architecture at Greep Technologies building borderless payment interfaces, developed core AI platform features at Goalmatic, and built event-driven voice-AI backends at SabInovates. I've worked across product engineering, ecosystem development, and technical
+        leadership roles—including campus coordination for Google Africa Developer Scholarship and UNESCO SDG4Youth Network.
+      </p> -->
+      <p>
+        I instrument what I ship: structured logging, Prometheus metrics, load testing with k6, and eval suites gating every prompt change in CI. Aside from software engineering, I hold a degree in Dentistry and Dental Surgery — and I'm deeply interested in companies working at the intersection of AI and healthcare.
+      </p>
     </section>
 
     <hr class="my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Skills -->
     <section class="mb-12">
-      <h2 class="mb-6 text-2xl font-semibold">Skills</h2>
+      <h2 class="mb-6 font-[Newsreader] text-2xl font-semibold">Skills</h2>
       <div class="space-y-6">
         <div v-for="group in skillGroups" :key="group.label">
           <h3 class="mb-3 text-sm font-semibold uppercase tracking-wide text-brand">{{ group.label }}</h3>
@@ -51,12 +56,12 @@
 
     <!-- Experience -->
     <section class="mb-12">
-      <h2 class="mb-6 text-2xl font-semibold">Experience</h2>
+      <h2 class="mb-6 font-[Newsreader] text-2xl font-semibold">Experience</h2>
       <div class="space-y-8">
         <div v-for="exp in experiences" :key="exp.company" class="border-b border-gray-200 pb-8 last:border-0 dark:border-zinc-800">
           <div class="-mb-5 flex flex-wrap items-baseline justify-between gap-2">
-            <h2 class="text-lg font-semibold">{{ exp.role }}</h2>
-            <span class="text-sm text-gray-500 dark:text-gray-500">{{ exp.duration }}</span>
+            <h2 class="font-[Newsreader] text-lg font-semibold">{{ exp.role }}</h2>
+            <span class="text-sm text-gray-500 dark:text-gray-500">{{ exp.type }} · {{ exp.duration }}</span>
           </div>
           <p class="-mb-1 text-gray-700 dark:text-gray-400">
             {{ exp.company }}
@@ -65,11 +70,6 @@
           <p class="mb-4 text-sm leading-relaxed text-gray-600 dark:text-gray-500">
             {{ exp.description }}
           </p>
-          <div class="flex flex-wrap gap-2">
-            <span v-for="tech in exp.stack" :key="tech" class="rounded border border-gray-300 px-2 py-1 text-xs text-gray-600 dark:border-zinc-700 dark:text-gray-400">
-              {{ tech }}
-            </span>
-          </div>
         </div>
       </div>
     </section>
@@ -77,15 +77,25 @@
     <hr class="my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Projects -->
-    <section class="mb-12 hidden">
-      <h2 class="mb-6 text-2xl font-semibold">Projects</h2>
+    <section class="mb-12">
+      <h2 class="mb-6 font-[Newsreader] text-2xl font-semibold">Case Studies</h2>
       <div class="space-y-8">
-        <div v-for="project in projects" :key="project.name" class="border-b border-gray-200 pb-8 last:border-0 dark:border-zinc-800">
-          <h3 class="mb-1 text-lg font-semibold">{{ project.name }}</h3>
+        <div v-for="project in flagshipProjects" :key="project.name" class="border-b border-gray-200 pb-8 last:border-0 dark:border-zinc-800">
+          <h3 class="mb-1 font-[Newsreader] text-lg font-semibold">{{ project.name }}</h3>
           <p class="mb-3 text-sm text-brand">{{ project.category }}</p>
           <p class="mb-4 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
             {{ project.description }}
           </p>
+          <dl class="mb-4 space-y-2 text-sm">
+            <div>
+              <dt class="font-semibold text-gray-700 dark:text-gray-300">Architecture</dt>
+              <dd class="text-gray-600 dark:text-gray-400">{{ project.xray.architecture }}</dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-gray-700 dark:text-gray-300">Trade-offs</dt>
+              <dd class="text-gray-600 dark:text-gray-400">{{ project.xray.tradeoff }}</dd>
+            </div>
+          </dl>
           <div class="mb-4 flex flex-wrap gap-2">
             <span v-for="tool in project.tools" :key="tool" class="rounded border border-gray-300 px-2 py-1 text-xs text-gray-600 dark:border-zinc-700 dark:text-gray-400">
               {{ tool }}
@@ -103,9 +113,20 @@
           </div>
         </div>
       </div>
+
+      <!-- Other projects, compact -->
+      <div class="mt-8">
+        <p class="mb-3 text-sm font-semibold text-gray-700 dark:text-gray-300">More projects</p>
+        <ul class="space-y-2">
+          <li v-for="project in otherProjects" :key="project.name" class="flex flex-wrap items-baseline justify-between gap-2 text-sm">
+            <a :href="project.website" target="_blank" rel="noopener" class="font-medium text-gray-700 transition hover:text-brand dark:text-gray-300">{{ project.name }} <span class="text-brand">↗</span></a>
+            <span class="text-gray-500 dark:text-gray-500">{{ project.category }}</span>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <hr class="my-8 hidden border-gray-200 dark:border-zinc-800" />
+    <hr class="my-8 border-gray-200 dark:border-zinc-800" />
 
     <!-- Find me on -->
     <section class="mb-12">
@@ -141,6 +162,9 @@
 <script setup lang="ts">
 import { experiences, projects, skillGroups, resumeUrl } from "~/data/portfolio";
 
+const flagshipProjects = projects.slice(0, 3);
+const otherProjects = projects.slice(3);
+
 useSeoMeta({
   title: "Samson O. Ikuomenisan — Senior Full-Stack Developer | drcodes.dev",
   description: "Senior full-stack developer building fintech, AI and commerce platforms with Vue, Nuxt, React and NestJS. Founder of Verix Innovations.",
@@ -148,3 +172,19 @@ useSeoMeta({
   ogDescription: "Fast, tested, accessible frontend engineering. Open to senior roles and consulting.",
 });
 </script>
+
+<style>
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.6s ease-out forwards;
+}
+</style>

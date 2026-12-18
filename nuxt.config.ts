@@ -93,9 +93,9 @@ export default defineNuxtConfig({
 
   googleFonts: {
     families: {
-      Inter: [400, 500],
-      "Space+Grotesk": [500, 600, 700],
-      "JetBrains+Mono": [400, 500, 700],
+      Sora: [400, 500, 600, 700],
+      Newsreader: [500, 600, 700],
+      "IBM+Plex+Mono": [400, 500, 700],
     },
     display: "swap",
     prefetch: true,
