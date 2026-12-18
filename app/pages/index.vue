@@ -17,7 +17,7 @@
     </header>
 
     <!-- Bio -->
-    <section class="reveal prose prose-gray dark:prose-invert mb-12 max-w-none">
+    <section class="reveal text-sm md:text-base prose prose-gray dark:prose-invert mb-12 max-w-none">
       <p>
         I'm a <strong>senior full-stack and AI systems engineer</strong> with 4+ years of experience shipping production software across fintech, AI automation, and infrastructure. I build systems that are <strong>fast, tested, observable, and actually deployed</strong> — not prototypes that sit in
         staging forever.
